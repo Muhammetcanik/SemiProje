@@ -1,0 +1,17 @@
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Repo\bin\Debug\net6.0\StockApp.Repo.deps.json
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Repo\bin\Debug\net6.0\StockApp.Repo.dll
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Repo\bin\Debug\net6.0\StockApp.Repo.pdb
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Repo\obj\Debug\net6.0\StockApp.Repo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Repo\obj\Debug\net6.0\StockApp.Repo.AssemblyInfoInputs.cache
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Repo\obj\Debug\net6.0\StockApp.Repo.AssemblyInfo.cs
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Repo\obj\Debug\net6.0\StockApp.Repo.csproj.CoreCompileInputs.cache
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Repo\obj\Debug\net6.0\StockApp.Repo.dll
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Repo\obj\Debug\net6.0\refint\StockApp.Repo.dll
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Repo\obj\Debug\net6.0\StockApp.Repo.pdb
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Repo\obj\Debug\net6.0\ref\StockApp.Repo.dll
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Repo\bin\Debug\net6.0\StockApp.Repo.runtimeconfig.json
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Repo\bin\Debug\net6.0\StockApp.Core.dll
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Repo\bin\Debug\net6.0\StockApp.Core.pdb
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Repo\obj\Debug\net6.0\StockApp.Repo.csproj.AssemblyReference.cache
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Repo\obj\Debug\net6.0\StockApp.8A9F1A5C.Up2Date
+C:\Users\muham\source\repos\47-Entity-DBFirst\StockApp.Repo\obj\Debug\net6.0\StockApp.Repo.genruntimeconfig.cache

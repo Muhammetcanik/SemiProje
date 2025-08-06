@@ -1,0 +1,29 @@
+﻿using StockApp.Core.BaseEntities;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace StockApp.Core.Entities
+{
+    public class Sale : BaseEntity
+    {
+        public int ProductId { get; set; }
+
+        public Product Product { get; set; }
+
+        public int CustomerId { get; set; }
+
+        public Customer Customer { get; set; }
+
+        public int Quantity { get; set; }
+
+        public decimal Price { get; set; }
+
+        public decimal TotalPrice => Price * Quantity;
+
+        public DateTime SaleDate { get; set; } 
+
+    }
+}
